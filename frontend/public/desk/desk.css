@@ -116,6 +116,9 @@ article {
 article:first-child {
   border: 0;
 }
+article > button {
+  margin-top: 8px;
+}
 output {
   display: block;
   color: var(--accent);
